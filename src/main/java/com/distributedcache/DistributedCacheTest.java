@@ -98,7 +98,7 @@ public class DistributedCacheTest {
     }
 }
 
-// Helper method to print node stats (would be added to CacheNode class)
+// Helper method to print node stats
 class CacheNodeHelper {
     static void printNodeStats(com.distributedcache.cache.CacheNode node) {
         System.out.println("Node " + node.getNodeId() + ": " + 
